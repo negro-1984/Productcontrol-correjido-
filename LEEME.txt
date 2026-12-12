@@ -1,0 +1,21 @@
+Product Control Admin 0.1.1 — proyecto Android independiente
+
+COMPILAR EN GITHUB
+1. Sube TODO el contenido de esta carpeta a la raíz de un repositorio (incluida la carpeta .github).
+2. Pestaña Actions > "Build Product Control Admin APK" > Run workflow.
+3. Al terminar, descarga el artefacto "product-control-admin-apk-debug" (contiene app-debug.apk).
+
+COMPILAR EN ANDROID STUDIO
+Abre esta carpeta, deja que sincronice y ejecuta :app:assembleDebug.
+Requisitos: JDK 17, Android SDK 35.
+
+VOZ
+Reconocimiento local (Android 12+, modelo de español sin conexión instalado). Sin nube.
+El texto se muestra para revisión; todavía no se guarda ni interpreta.
+
+RED
+Solo se permite HTTP hacia 192.168.1.20 (ver res/xml/network_security_config.xml
+y ApiConfig.kt). Cambia ambos si tu servidor tiene otra IP, o usa HTTPS.
+
+ESTADO
+No se ha compilado en el entorno donde se generó. Verifica el primer build.
